@@ -1,0 +1,8 @@
+# Copy this file to terraform.tfvars and customize values
+aws_region = "us-east-1"
+project_name = "aws-agentic-etl"
+environment = "dev"
+db_instance_class = "db.t3.micro"
+db_allocated_storage = 20
+db_name = "agentic_etl"
+db_username = "postgres"

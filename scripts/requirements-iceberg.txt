@@ -1,0 +1,11 @@
+# Iceberg Data Lake Requirements
+pandas>=1.5.0
+psycopg2-binary>=2.9.0
+boto3>=1.26.0
+pyspark>=3.4.0
+
+# Iceberg Spark integration (these JARs need to be available to Spark)
+# Download these separately:
+# - iceberg-spark-runtime-3.4_2.12-1.4.2.jar
+# - aws-java-sdk-bundle-1.12.x.jar
+# - hadoop-aws-3.3.x.jar
